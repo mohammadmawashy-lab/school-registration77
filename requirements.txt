@@ -1,0 +1,6 @@
+Flask
+gunicorn
+reportlab
+Pillow
+arabic_reshaper
+python-bidi
